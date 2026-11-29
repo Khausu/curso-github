@@ -331,4 +331,8 @@ class Test {
     probarEsNumeroDeficiente(){
         return this.calc.esNumeroDeficiente(10) === true && this.calc.esNumeroDeficiente(12) === false;
     }
+
+    probarKilometrosAMillas(){
+        return Math.abs(this.calc.kilometrosAMillas(10) - 6.21371) < 1e-9;
+    }
 }
