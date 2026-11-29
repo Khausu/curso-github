@@ -462,4 +462,8 @@ class Calculadora{
         if(n < 1 || !Number.isInteger(n)){ return false }
         return this.sumaDivisores(n) < n * 2;
     }
+
+    kilometrosAMillas(km){
+        return km * 0.621371;
+    }
 }
