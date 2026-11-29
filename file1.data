@@ -457,4 +457,9 @@ class Calculadora{
         if(n < 1 || !Number.isInteger(n)){ return false }
         return this.sumaDivisores(n) > n * 2;
     }
+
+    esNumeroDeficiente(n){
+        if(n < 1 || !Number.isInteger(n)){ return false }
+        return this.sumaDivisores(n) < n * 2;
+    }
 }
