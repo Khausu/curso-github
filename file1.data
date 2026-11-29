@@ -466,4 +466,8 @@ class Calculadora{
     kilometrosAMillas(km){
         return km * 0.621371;
     }
+
+    millasAKilometros(millas){
+        return millas / 0.621371;
+    }
 }
