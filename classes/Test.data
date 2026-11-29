@@ -339,4 +339,8 @@ class Test {
     probarMillasAKilometros(){
         return Math.abs(this.calc.millasAKilometros(6.21371) - 10) < 1e-9;
     }
+
+    probarKilogramosALibras(){
+        return Math.abs(this.calc.kilogramosALibras(5) - 11.0231) < 1e-9;
+    }
 }
