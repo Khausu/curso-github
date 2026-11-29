@@ -323,4 +323,8 @@ class Test {
     probarEsPentagonal(){
         return this.calc.esPentagonal(22) === true && this.calc.esPentagonal(23) === false;
     }
+
+    probarEsNumeroAbundante(){
+        return this.calc.esNumeroAbundante(12) === true && this.calc.esNumeroAbundante(10) === false;
+    }
 }
