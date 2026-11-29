@@ -327,4 +327,8 @@ class Test {
     probarEsNumeroAbundante(){
         return this.calc.esNumeroAbundante(12) === true && this.calc.esNumeroAbundante(10) === false;
     }
+
+    probarEsNumeroDeficiente(){
+        return this.calc.esNumeroDeficiente(10) === true && this.calc.esNumeroDeficiente(12) === false;
+    }
 }
