@@ -22,6 +22,7 @@ La clase `Calculadora` (en `file1.data`) incluye:
 - numeroTriangular, esTriangular, mediana, moda, rangoNumeros
 - sumaRango, productoRango, esMultiploComun, esNumeroFeliz, esPalindromoBinario
 - distanciaEuclidiana, magnitudVector, productoEscalar, numeroPentagonal, esPentagonal
+- esNumeroAbundante, esNumeroDeficiente, kilometrosAMillas, millasAKilometros, kilogramosALibras
 
 ## Pruebas
 
@@ -40,7 +41,9 @@ sumaPares, sumaImpares, varianza, desviacionEstandar, esArmstrong, raizN,
 logaritmo, esPotenciaDe, diferenciaPorcentual, normalizar, numeroTriangular,
 esTriangular, mediana, moda, rangoNumeros, sumaRango, productoRango,
 esMultiploComun, esNumeroFeliz, esPalindromoBinario, distanciaEuclidiana,
-magnitudVector, productoEscalar, numeroPentagonal y esPentagonal.
+magnitudVector, productoEscalar, numeroPentagonal, esPentagonal,
+esNumeroAbundante, esNumeroDeficiente, kilometrosAMillas, millasAKilometros
+y kilogramosALibras.
 
 ## Ramas
 
