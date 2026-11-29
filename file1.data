@@ -470,4 +470,8 @@ class Calculadora{
     millasAKilometros(millas){
         return millas / 0.621371;
     }
+
+    kilogramosALibras(kg){
+        return kg * 2.20462;
+    }
 }
