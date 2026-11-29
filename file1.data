@@ -452,4 +452,26 @@ class Calculadora{
         const raiz = (1 + Math.sqrt(1 + 24 * n)) / 6;
         return raiz === Math.trunc(raiz);
     }
+
+    esNumeroAbundante(n){
+        if(n < 1 || !Number.isInteger(n)){ return false }
+        return this.sumaDivisores(n) > n * 2;
+    }
+
+    esNumeroDeficiente(n){
+        if(n < 1 || !Number.isInteger(n)){ return false }
+        return this.sumaDivisores(n) < n * 2;
+    }
+
+    kilometrosAMillas(km){
+        return km * 0.621371;
+    }
+
+    millasAKilometros(millas){
+        return millas / 0.621371;
+    }
+
+    kilogramosALibras(kg){
+        return kg * 2.20462;
+    }
 }

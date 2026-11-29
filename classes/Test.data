@@ -323,4 +323,24 @@ class Test {
     probarEsPentagonal(){
         return this.calc.esPentagonal(22) === true && this.calc.esPentagonal(23) === false;
     }
+
+    probarEsNumeroAbundante(){
+        return this.calc.esNumeroAbundante(12) === true && this.calc.esNumeroAbundante(10) === false;
+    }
+
+    probarEsNumeroDeficiente(){
+        return this.calc.esNumeroDeficiente(10) === true && this.calc.esNumeroDeficiente(12) === false;
+    }
+
+    probarKilometrosAMillas(){
+        return Math.abs(this.calc.kilometrosAMillas(10) - 6.21371) < 1e-9;
+    }
+
+    probarMillasAKilometros(){
+        return Math.abs(this.calc.millasAKilometros(6.21371) - 10) < 1e-9;
+    }
+
+    probarKilogramosALibras(){
+        return Math.abs(this.calc.kilogramosALibras(5) - 11.0231) < 1e-9;
+    }
 }
