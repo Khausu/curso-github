@@ -343,4 +343,24 @@ class Test {
     probarKilogramosALibras(){
         return Math.abs(this.calc.kilogramosALibras(5) - 11.0231) < 1e-9;
     }
+
+    probarNumeroHexagonal(){
+        return this.calc.numeroHexagonal(4) === 28;
+    }
+
+    probarEsHexagonal(){
+        return this.calc.esHexagonal(28) === true && this.calc.esHexagonal(29) === false;
+    }
+
+    probarSumaCuadrados(){
+        return this.calc.sumaCuadrados(1, 2, 3) === 14;
+    }
+
+    probarSumaCubos(){
+        return this.calc.sumaCubos(1, 2, 3) === 36;
+    }
+
+    probarEsMultiploDeTodos(){
+        return this.calc.esMultiploDeTodos(60, 3, 4, 5) === true && this.calc.esMultiploDeTodos(50, 3, 4, 5) === false;
+    }
 }

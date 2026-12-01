@@ -474,4 +474,28 @@ class Calculadora{
     kilogramosALibras(kg){
         return kg * 2.20462;
     }
+
+    numeroHexagonal(n){
+        if(n < 0 || !Number.isInteger(n)){ return null }
+        return n * (2 * n - 1);
+    }
+
+    esHexagonal(n){
+        if(n < 0 || !Number.isInteger(n)){ return false }
+        const raiz = (1 + Math.sqrt(1 + 8 * n)) / 4;
+        return raiz === Math.trunc(raiz);
+    }
+
+    sumaCuadrados(...nums){
+        return nums.reduce((t, n) => t + n ** 2, 0);
+    }
+
+    sumaCubos(...nums){
+        return nums.reduce((t, n) => t + n ** 3, 0);
+    }
+
+    esMultiploDeTodos(n, ...divisores){
+        if(divisores.length === 0){ return false }
+        return divisores.every(d => this.esDivisible(n, d));
+    }
 }
