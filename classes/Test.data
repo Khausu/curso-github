@@ -343,4 +343,8 @@ class Test {
     probarKilogramosALibras(){
         return Math.abs(this.calc.kilogramosALibras(5) - 11.0231) < 1e-9;
     }
+
+    probarNumeroHexagonal(){
+        return this.calc.numeroHexagonal(4) === 28;
+    }
 }
