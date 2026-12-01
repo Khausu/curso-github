@@ -485,4 +485,8 @@ class Calculadora{
         const raiz = (1 + Math.sqrt(1 + 8 * n)) / 4;
         return raiz === Math.trunc(raiz);
     }
+
+    sumaCuadrados(...nums){
+        return nums.reduce((t, n) => t + n ** 2, 0);
+    }
 }
