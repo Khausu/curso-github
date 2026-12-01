@@ -359,4 +359,8 @@ class Test {
     probarSumaCubos(){
         return this.calc.sumaCubos(1, 2, 3) === 36;
     }
+
+    probarEsMultiploDeTodos(){
+        return this.calc.esMultiploDeTodos(60, 3, 4, 5) === true && this.calc.esMultiploDeTodos(50, 3, 4, 5) === false;
+    }
 }
