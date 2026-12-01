@@ -489,4 +489,8 @@ class Calculadora{
     sumaCuadrados(...nums){
         return nums.reduce((t, n) => t + n ** 2, 0);
     }
+
+    sumaCubos(...nums){
+        return nums.reduce((t, n) => t + n ** 3, 0);
+    }
 }
