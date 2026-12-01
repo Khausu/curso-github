@@ -351,4 +351,8 @@ class Test {
     probarEsHexagonal(){
         return this.calc.esHexagonal(28) === true && this.calc.esHexagonal(29) === false;
     }
+
+    probarSumaCuadrados(){
+        return this.calc.sumaCuadrados(1, 2, 3) === 14;
+    }
 }
