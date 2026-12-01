@@ -347,4 +347,8 @@ class Test {
     probarNumeroHexagonal(){
         return this.calc.numeroHexagonal(4) === 28;
     }
+
+    probarEsHexagonal(){
+        return this.calc.esHexagonal(28) === true && this.calc.esHexagonal(29) === false;
+    }
 }
