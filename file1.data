@@ -479,4 +479,10 @@ class Calculadora{
         if(n < 0 || !Number.isInteger(n)){ return null }
         return n * (2 * n - 1);
     }
+
+    esHexagonal(n){
+        if(n < 0 || !Number.isInteger(n)){ return false }
+        const raiz = (1 + Math.sqrt(1 + 8 * n)) / 4;
+        return raiz === Math.trunc(raiz);
+    }
 }
