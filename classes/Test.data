@@ -379,4 +379,8 @@ class Test {
     probarSumaPrimos(){
         return this.calc.sumaPrimos(1, 10) === 17;
     }
+
+    probarEsPrimoGemelo(){
+        return this.calc.esPrimoGemelo(13) === true && this.calc.esPrimoGemelo(23) === false;
+    }
 }
