@@ -375,4 +375,8 @@ class Test {
     probarContarPrimos(){
         return this.calc.contarPrimos(1, 10) === 4;
     }
+
+    probarSumaPrimos(){
+        return this.calc.sumaPrimos(1, 10) === 17;
+    }
 }
