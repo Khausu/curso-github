@@ -511,4 +511,13 @@ class Calculadora{
         }
         return candidato;
     }
+
+    contarPrimos(a, b){
+        if(a > b){ return null }
+        let contador = 0;
+        for(let i = a; i <= b; i++){
+            if(this.esPrimo(i)){ contador++; }
+        }
+        return contador;
+    }
 }
