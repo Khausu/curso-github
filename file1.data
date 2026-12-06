@@ -498,4 +498,9 @@ class Calculadora{
         if(divisores.length === 0){ return false }
         return divisores.every(d => this.esDivisible(n, d));
     }
+
+    raizEntera(n){
+        if(n < 0){ return null }
+        return Math.floor(Math.sqrt(n));
+    }
 }
