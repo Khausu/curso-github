@@ -529,4 +529,9 @@ class Calculadora{
         }
         return suma;
     }
+
+    esPrimoGemelo(n){
+        if(!this.esPrimo(n)){ return false }
+        return this.esPrimo(n - 2) || this.esPrimo(n + 2);
+    }
 }
