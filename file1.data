@@ -503,4 +503,12 @@ class Calculadora{
         if(n < 0){ return null }
         return Math.floor(Math.sqrt(n));
     }
+
+    siguientePrimo(n){
+        let candidato = Math.trunc(n) + 1;
+        while(!this.esPrimo(candidato)){
+            candidato++;
+        }
+        return candidato;
+    }
 }
