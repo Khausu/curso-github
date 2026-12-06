@@ -363,4 +363,24 @@ class Test {
     probarEsMultiploDeTodos(){
         return this.calc.esMultiploDeTodos(60, 3, 4, 5) === true && this.calc.esMultiploDeTodos(50, 3, 4, 5) === false;
     }
+
+    probarRaizEntera(){
+        return this.calc.raizEntera(10) === 3 && this.calc.raizEntera(16) === 4;
+    }
+
+    probarSiguientePrimo(){
+        return this.calc.siguientePrimo(10) === 11 && this.calc.siguientePrimo(13) === 17;
+    }
+
+    probarContarPrimos(){
+        return this.calc.contarPrimos(1, 10) === 4;
+    }
+
+    probarSumaPrimos(){
+        return this.calc.sumaPrimos(1, 10) === 17;
+    }
+
+    probarEsPrimoGemelo(){
+        return this.calc.esPrimoGemelo(13) === true && this.calc.esPrimoGemelo(23) === false;
+    }
 }
