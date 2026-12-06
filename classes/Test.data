@@ -363,4 +363,8 @@ class Test {
     probarEsMultiploDeTodos(){
         return this.calc.esMultiploDeTodos(60, 3, 4, 5) === true && this.calc.esMultiploDeTodos(50, 3, 4, 5) === false;
     }
+
+    probarRaizEntera(){
+        return this.calc.raizEntera(10) === 3 && this.calc.raizEntera(16) === 4;
+    }
 }
