@@ -367,4 +367,8 @@ class Test {
     probarRaizEntera(){
         return this.calc.raizEntera(10) === 3 && this.calc.raizEntera(16) === 4;
     }
+
+    probarSiguientePrimo(){
+        return this.calc.siguientePrimo(10) === 11 && this.calc.siguientePrimo(13) === 17;
+    }
 }
