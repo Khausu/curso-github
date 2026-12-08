@@ -383,4 +383,24 @@ class Test {
     probarEsPrimoGemelo(){
         return this.calc.esPrimoGemelo(13) === true && this.calc.esPrimoGemelo(23) === false;
     }
+
+    probarPromedioArmonico(){
+        return this.calc.promedioArmonico(1, 4) === 1.6;
+    }
+
+    probarPulgadasACentimetros(){
+        return this.calc.pulgadasACentimetros(10) === 25.4;
+    }
+
+    probarCentimetrosAPulgadas(){
+        return this.calc.centimetrosAPulgadas(25.4) === 10;
+    }
+
+    probarAnguloComplementario(){
+        return this.calc.anguloComplementario(30) === 60;
+    }
+
+    probarAnguloSuplementario(){
+        return this.calc.anguloSuplementario(110) === 70;
+    }
 }

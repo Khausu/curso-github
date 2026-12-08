@@ -534,4 +534,28 @@ class Calculadora{
         if(!this.esPrimo(n)){ return false }
         return this.esPrimo(n - 2) || this.esPrimo(n + 2);
     }
+
+    promedioArmonico(...nums){
+        if(nums.length === 0 || nums.some(n => n === 0)){ return null }
+        const sumaInversos = nums.reduce((t, n) => t + 1 / n, 0);
+        return nums.length / sumaInversos;
+    }
+
+    pulgadasACentimetros(pulgadas){
+        return pulgadas * 2.54;
+    }
+
+    centimetrosAPulgadas(cm){
+        return cm / 2.54;
+    }
+
+    anguloComplementario(grados){
+        if(grados < 0 || grados > 90){ return null }
+        return 90 - grados;
+    }
+
+    anguloSuplementario(grados){
+        if(grados < 0 || grados > 180){ return null }
+        return 180 - grados;
+    }
 }
