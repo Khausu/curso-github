@@ -553,4 +553,9 @@ class Calculadora{
         if(grados < 0 || grados > 90){ return null }
         return 90 - grados;
     }
+
+    anguloSuplementario(grados){
+        if(grados < 0 || grados > 180){ return null }
+        return 180 - grados;
+    }
 }
