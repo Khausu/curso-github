@@ -540,4 +540,8 @@ class Calculadora{
         const sumaInversos = nums.reduce((t, n) => t + 1 / n, 0);
         return nums.length / sumaInversos;
     }
+
+    pulgadasACentimetros(pulgadas){
+        return pulgadas * 2.54;
+    }
 }
