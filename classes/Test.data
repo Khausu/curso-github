@@ -399,4 +399,8 @@ class Test {
     probarAnguloComplementario(){
         return this.calc.anguloComplementario(30) === 60;
     }
+
+    probarAnguloSuplementario(){
+        return this.calc.anguloSuplementario(110) === 70;
+    }
 }
