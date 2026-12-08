@@ -387,4 +387,8 @@ class Test {
     probarPromedioArmonico(){
         return this.calc.promedioArmonico(1, 4) === 1.6;
     }
+
+    probarPulgadasACentimetros(){
+        return this.calc.pulgadasACentimetros(10) === 25.4;
+    }
 }
