@@ -534,4 +534,10 @@ class Calculadora{
         if(!this.esPrimo(n)){ return false }
         return this.esPrimo(n - 2) || this.esPrimo(n + 2);
     }
+
+    promedioArmonico(...nums){
+        if(nums.length === 0 || nums.some(n => n === 0)){ return null }
+        const sumaInversos = nums.reduce((t, n) => t + 1 / n, 0);
+        return nums.length / sumaInversos;
+    }
 }
