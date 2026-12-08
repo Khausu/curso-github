@@ -391,4 +391,8 @@ class Test {
     probarPulgadasACentimetros(){
         return this.calc.pulgadasACentimetros(10) === 25.4;
     }
+
+    probarCentimetrosAPulgadas(){
+        return this.calc.centimetrosAPulgadas(25.4) === 10;
+    }
 }
