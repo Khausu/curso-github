@@ -25,6 +25,7 @@ La clase `Calculadora` (en `file1.data`) incluye:
 - esNumeroAbundante, esNumeroDeficiente, kilometrosAMillas, millasAKilometros, kilogramosALibras
 - numeroHexagonal, esHexagonal, sumaCuadrados, sumaCubos, esMultiploDeTodos
 - raizEntera, siguientePrimo, contarPrimos, sumaPrimos, esPrimoGemelo
+- promedioArmonico, pulgadasACentimetros, centimetrosAPulgadas, anguloComplementario, anguloSuplementario
 
 ## Pruebas
 
@@ -46,8 +47,9 @@ esMultiploComun, esNumeroFeliz, esPalindromoBinario, distanciaEuclidiana,
 magnitudVector, productoEscalar, numeroPentagonal, esPentagonal,
 esNumeroAbundante, esNumeroDeficiente, kilometrosAMillas, millasAKilometros,
 kilogramosALibras, numeroHexagonal, esHexagonal, sumaCuadrados, sumaCubos,
-esMultiploDeTodos, raizEntera, siguientePrimo, contarPrimos, sumaPrimos
-y esPrimoGemelo.
+esMultiploDeTodos, raizEntera, siguientePrimo, contarPrimos, sumaPrimos,
+esPrimoGemelo, promedioArmonico, pulgadasACentimetros, centimetrosAPulgadas,
+anguloComplementario y anguloSuplementario.
 
 ## Ramas
 
