@@ -383,4 +383,8 @@ class Test {
     probarEsPrimoGemelo(){
         return this.calc.esPrimoGemelo(13) === true && this.calc.esPrimoGemelo(23) === false;
     }
+
+    probarPromedioArmonico(){
+        return this.calc.promedioArmonico(1, 4) === 1.6;
+    }
 }
