@@ -403,4 +403,8 @@ class Test {
     probarAnguloSuplementario(){
         return this.calc.anguloSuplementario(110) === 70;
     }
+
+    probarSegundosAMinutos(){
+        return this.calc.segundosAMinutos(120) === 2;
+    }
 }
