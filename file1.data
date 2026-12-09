@@ -558,4 +558,30 @@ class Calculadora{
         if(grados < 0 || grados > 180){ return null }
         return 180 - grados;
     }
+
+    segundosAMinutos(segundos){
+        return segundos / 60;
+    }
+
+    minutosAHoras(minutos){
+        return minutos / 60;
+    }
+
+    horasASegundos(horas){
+        return horas * 3600;
+    }
+
+    esDivisorComun(n, a, b){
+        return this.esDivisible(a, n) && this.esDivisible(b, n);
+    }
+
+    sumaFibonacci(n){
+        if(n < 0 || !Number.isInteger(n)){ return null }
+        let suma = 0, a = 0, b = 1;
+        for(let i = 0; i < n; i++){
+            suma += a;
+            [a, b] = [b, a + b];
+        }
+        return suma;
+    }
 }

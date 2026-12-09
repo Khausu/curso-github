@@ -403,4 +403,24 @@ class Test {
     probarAnguloSuplementario(){
         return this.calc.anguloSuplementario(110) === 70;
     }
+
+    probarSegundosAMinutos(){
+        return this.calc.segundosAMinutos(120) === 2;
+    }
+
+    probarMinutosAHoras(){
+        return this.calc.minutosAHoras(120) === 2;
+    }
+
+    probarHorasASegundos(){
+        return this.calc.horasASegundos(2) === 7200;
+    }
+
+    probarEsDivisorComun(){
+        return this.calc.esDivisorComun(3, 9, 12) === true && this.calc.esDivisorComun(5, 9, 12) === false;
+    }
+
+    probarSumaFibonacci(){
+        return this.calc.sumaFibonacci(6) === 12;
+    }
 }
