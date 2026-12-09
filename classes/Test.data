@@ -419,4 +419,8 @@ class Test {
     probarEsDivisorComun(){
         return this.calc.esDivisorComun(3, 9, 12) === true && this.calc.esDivisorComun(5, 9, 12) === false;
     }
+
+    probarSumaFibonacci(){
+        return this.calc.sumaFibonacci(6) === 12;
+    }
 }
