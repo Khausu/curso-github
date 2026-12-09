@@ -570,4 +570,8 @@ class Calculadora{
     horasASegundos(horas){
         return horas * 3600;
     }
+
+    esDivisorComun(n, a, b){
+        return this.esDivisible(a, n) && this.esDivisible(b, n);
+    }
 }
