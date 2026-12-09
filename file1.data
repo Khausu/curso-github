@@ -566,4 +566,8 @@ class Calculadora{
     minutosAHoras(minutos){
         return minutos / 60;
     }
+
+    horasASegundos(horas){
+        return horas * 3600;
+    }
 }
