@@ -411,4 +411,8 @@ class Test {
     probarMinutosAHoras(){
         return this.calc.minutosAHoras(120) === 2;
     }
+
+    probarHorasASegundos(){
+        return this.calc.horasASegundos(2) === 7200;
+    }
 }
