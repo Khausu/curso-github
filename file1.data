@@ -562,4 +562,8 @@ class Calculadora{
     segundosAMinutos(segundos){
         return segundos / 60;
     }
+
+    minutosAHoras(minutos){
+        return minutos / 60;
+    }
 }
