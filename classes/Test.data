@@ -407,4 +407,8 @@ class Test {
     probarSegundosAMinutos(){
         return this.calc.segundosAMinutos(120) === 2;
     }
+
+    probarMinutosAHoras(){
+        return this.calc.minutosAHoras(120) === 2;
+    }
 }
