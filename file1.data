@@ -574,4 +574,14 @@ class Calculadora{
     esDivisorComun(n, a, b){
         return this.esDivisible(a, n) && this.esDivisible(b, n);
     }
+
+    sumaFibonacci(n){
+        if(n < 0 || !Number.isInteger(n)){ return null }
+        let suma = 0, a = 0, b = 1;
+        for(let i = 0; i < n; i++){
+            suma += a;
+            [a, b] = [b, a + b];
+        }
+        return suma;
+    }
 }
