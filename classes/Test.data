@@ -415,4 +415,8 @@ class Test {
     probarHorasASegundos(){
         return this.calc.horasASegundos(2) === 7200;
     }
+
+    probarEsDivisorComun(){
+        return this.calc.esDivisorComun(3, 9, 12) === true && this.calc.esDivisorComun(5, 9, 12) === false;
+    }
 }
