@@ -558,4 +558,8 @@ class Calculadora{
         if(grados < 0 || grados > 180){ return null }
         return 180 - grados;
     }
+
+    segundosAMinutos(segundos){
+        return segundos / 60;
+    }
 }
