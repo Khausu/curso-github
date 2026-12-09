@@ -26,6 +26,7 @@ La clase `Calculadora` (en `file1.data`) incluye:
 - numeroHexagonal, esHexagonal, sumaCuadrados, sumaCubos, esMultiploDeTodos
 - raizEntera, siguientePrimo, contarPrimos, sumaPrimos, esPrimoGemelo
 - promedioArmonico, pulgadasACentimetros, centimetrosAPulgadas, anguloComplementario, anguloSuplementario
+- segundosAMinutos, minutosAHoras, horasASegundos, esDivisorComun, sumaFibonacci
 
 ## Pruebas
 
@@ -49,7 +50,8 @@ esNumeroAbundante, esNumeroDeficiente, kilometrosAMillas, millasAKilometros,
 kilogramosALibras, numeroHexagonal, esHexagonal, sumaCuadrados, sumaCubos,
 esMultiploDeTodos, raizEntera, siguientePrimo, contarPrimos, sumaPrimos,
 esPrimoGemelo, promedioArmonico, pulgadasACentimetros, centimetrosAPulgadas,
-anguloComplementario y anguloSuplementario.
+anguloComplementario, anguloSuplementario, segundosAMinutos, minutosAHoras,
+horasASegundos, esDivisorComun y sumaFibonacci.
 
 ## Ramas
 
